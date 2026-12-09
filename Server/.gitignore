@@ -1,0 +1,37 @@
+# Environment files (CONFIDENTIAL - never commit)
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build/output files
+.build/
+/out/
+/public/output/
+
+# Database migrations
+/migrations/
+
+# IDE specific
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*.bak
+
+# Logs
+*.log
+
+# Server specific
+*.key
+*.pem
+*.pfx
+*.crt
+
+# Git
+/.git/
