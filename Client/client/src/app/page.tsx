@@ -474,7 +474,7 @@ export default function Home() {
               />
               <span>
                 {backendConnected
-                  ? "Connected to Backend API (localhost:8000) • Live Sync Active"
+                  ? "Connected to Backend API (codetrack-vj9q.onrender.com) • Live Sync Active"
                   : "Connecting to Backend API..."}
               </span>
             </div>

@@ -20,6 +20,7 @@ app.use(
       if (!origin) return callback(null, true);
       const allowedOrigins = [
         process.env.CLIENT_URL,
+        "https://code-track-ecru.vercel.app",
         "http://localhost:3000",
         "http://localhost:3001",
         "http://127.0.0.1:3000",

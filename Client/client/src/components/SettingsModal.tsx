@@ -286,7 +286,7 @@ export default function SettingsModal({
                   </span>
                 </div>
                 <div className="text-[11px] text-zinc-400 font-mono">
-                  Endpoint: http://localhost:8000/api
+                  Endpoint: https://codetrack-vj9q.onrender.com/api
                 </div>
               </div>
 
